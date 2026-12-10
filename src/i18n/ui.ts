@@ -416,6 +416,32 @@ const es = {
 			],
 			more: 'En CoreScope también puedes ver paquetes en tiempo real, rutas entre nodos y estadísticas de la red.',
 		},
+		tour: {
+			start: 'Guía rápida del mapa',
+			next: 'Siguiente',
+			prev: 'Anterior',
+			done: 'Terminar',
+			close: 'Cerrar la guía',
+			progress: '{{current}} de {{total}}',
+			steps: {
+				open: {
+					title: 'CoreScope, el monitor de la red',
+					desc: 'Este botón abre CoreScope en una pestaña nueva. Ahí ves paquetes en tiempo real, rutas entre nodos y estadísticas de la red.',
+				},
+				frame: {
+					title: 'El mapa en vivo',
+					desc: 'Cada punto es un nodo o repetidor que se anunció con ubicación y que un observador escuchó. Arrastra para moverte y usa la rueda o dos dedos para hacer zoom.',
+				},
+				caption: {
+					title: 'Si el mapa no carga',
+					desc: 'Algunas redes bloquean mapas incrustados. Este enlace abre el mismo mapa directo en CoreScope.',
+				},
+				how: {
+					title: '¿No ves tu nodo?',
+					desc: 'Tu nodo sale cuando manda un anuncio con ubicación y un observador lo oye. Esta sección explica cómo lograrlo y cuánto mostrar.',
+				},
+			},
+		},
 	},
 };
 
@@ -801,6 +827,32 @@ const en: Dictionary = {
 				},
 			],
 			more: 'CoreScope also shows live packets, routes between nodes and network statistics.',
+		},
+		tour: {
+			start: 'Quick map guide',
+			next: 'Next',
+			prev: 'Back',
+			done: 'Finish',
+			close: 'Close the guide',
+			progress: '{{current}} of {{total}}',
+			steps: {
+				open: {
+					title: 'CoreScope, the network monitor',
+					desc: 'This button opens CoreScope in a new tab. There you see live packets, routes between nodes and network statistics.',
+				},
+				frame: {
+					title: 'The live map',
+					desc: 'Each point is a node or repeater that advertised a location and was heard by an observer. Drag to move around and use the scroll wheel or two fingers to zoom.',
+				},
+				caption: {
+					title: 'If the map does not load',
+					desc: 'Some networks block embedded maps. This link opens the same map directly in CoreScope.',
+				},
+				how: {
+					title: "Can't see your node?",
+					desc: 'Your node shows up when it sends an advert with a location and an observer hears it. This section explains how to get there and how much to show.',
+				},
+			},
 		},
 	},
 };
